@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mega Sena APK</string>
+
+    <string name="hint">Digite o numero entre 6 e 15</string>
+    <string name="title">Sorteie seus números</string>
+    <string name="textview">TextView</string>
+    <string name="button">Sortear</string>
+    <string name="name">Name</string>
+    <string name="testando">Testando formatação</string>
+
+
+</resources>
